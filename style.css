@@ -1,0 +1,148 @@
+html {
+   scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eee;
+}
+
+.header {
+    background: #007979;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.navigasi {
+    background: #24B1B1;
+    padding: 15px;
+    margin: auto;
+}
+.navigasi a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+.navigasi a:hover {
+   background: var(--back);
+   transition: 0.5s;
+   color: black;
+}
+.content {
+    background: rgb(200, 223, 159);
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid white;
+
+}
+.content p {
+    text-align: center;
+}
+h2 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #06202B;
+
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 25px;
+}
+ img {
+    width: 350px;
+    border: 3px solid lightgray;
+    padding: 5px;
+    margin: auto;
+    
+ }
+ table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+
+ }
+ th {
+    background: #24B1B1;
+    color: white;
+    padding: 10px;
+    border: 1px solid gray;
+ }
+ td {
+    padding: 10px;
+    border: 1px solid gray;
+
+ }
+ tr {
+    background: white;
+ }
+ .form-box {
+    background: white;
+    border: 1px solid white;
+    padding: 20px;
+ }
+ label {
+    font-weight: bold;
+ }
+ input,select,textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+ }
+ button {
+    background: #24B1B1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    
+ }
+
+ button:hover {
+    background: royalblue;
+ }
+ .footer {
+    background: #24B1B1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+ }
+
+ .gallery {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   margin-top: 20px;
+ }
+ .card {
+   margin: 10px;
+   background: rgba(134, 197, 18, 0.212);
+   border: 1px solid white;
+   padding: 50px;
+   text-align: center;
+   
+ }
+ .card img {
+   width: 100%;
+   height: 220px;
+   object-fit: fill;
+   border: 3px solid lightgray;
+   padding: 5px;
+   box-sizing: border-box;
+   border: black;
+
+ }
+ .card h3 {
+   color: #007979;
+   margin-top: 10px;
+   margin-bottom: 10px;
+ }
+ .card p {
+   font-size: 15px;
+ }
